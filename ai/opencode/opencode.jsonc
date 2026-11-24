@@ -1,0 +1,28 @@
+// NOTE: DO NOT place secrets or sensitive details in this file.
+//
+//       Only centralized behavior goes into this file.
+//
+//       Place project-specific configuration files with AI model providers, MCP
+//       servers:
+//       1. in a "profile" opencode.json and include via ${OPENCODE_CONFIG}
+//       2. in project-specific work folders: `<project-root>/.opencode/opencode.jsonc`
+//       3. or use a combination of the two.
+//
+//       Then run `opencode --standalone`.
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // See https://opencode.ai/docs/agents.
+  // OpenCode ships with built-in ones like 'build' (default) and 'plan'
+  // (see https://opencode.ai/docs/agents#built-ins).
+  "default_agent": "build",
+
+  // https://opencode.ai/docs/compaction/
+  // May add specific compaction for a `provider` or even a `model`.
+  "compaction": {
+    "auto": true,
+    "prune": true, // Strips stale tool outputs (e.g., old file reads/logs) first
+    "keep": { "tokens": 15000 }, // Preserves recent working turns intact during compaction
+    "buffer": 20000, // Triggers compaction with enough headroom before hitting context limits
+  },
+}
