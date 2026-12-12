@@ -1,0 +1,31 @@
+# Symlink this file from ~/.config/ghostty/config.ghostty
+#
+# Note: in the terminal, C+M+, reloads the configuration.
+# Note: `ghostty +show-config` shows effective configuration.
+
+# Keybindings.
+#
+# Note: 'ctrl', 'shift' can be used.
+# Note: `ghostty +list-keybinds` shows keybindings.
+# Note: `ghostty +list-keybinds --default` shows default keybindings.
+keybind = ctrl+s=start_search
+
+# Appearance
+#
+# For a complete list run `ghostty +list-themes`
+theme = "Builtin Pastel Dark"
+font-family = "Roboto Mono"
+font-size = 10.5
+cursor-style = bar
+cursor-style-blink = false
+
+clipboard-read = allow
+clipboard-write = allow
+
+window-theme = dark
+window-decoration = auto
+window-padding-x = 2
+window-height = 24
+window-width = 80
+
+selection-word-chars = " \t'\"│`|:,()[]{}<>$"
