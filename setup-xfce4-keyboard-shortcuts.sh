@@ -104,7 +104,7 @@ done
 <Alt>F3               |  xfce4-appfinder
 <Primary><Alt>Delete  |  xflock4
 <Primary><Alt>l       |  xflock4
-<Primary><Alt>t       |  xfce4-terminal
+<Primary><Alt>t       |  ghostty
 <Super>a              |  xfce4-appfinder
 # Full screen screenshot
 <Alt>Insert           | xfce4-screenshooter -f
