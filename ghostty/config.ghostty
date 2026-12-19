@@ -3,17 +3,21 @@
 # Note: in the terminal, C+M+, reloads the configuration.
 # Note: `ghostty +show-config` shows effective configuration.
 
+working-directory = "home"
+
 # Keybindings.
 #
 # Note: 'ctrl', 'shift' can be used.
 # Note: `ghostty +list-keybinds` shows keybindings.
 # Note: `ghostty +list-keybinds --default` shows default keybindings.
-keybind = ctrl+s=start_search
+keybind = ctrl+f=start_search
+keybind = ctrl+shift+page_up=move_tab:-1
+keybind = ctrl+shift+page_down=move_tab:+1
 
 # Appearance
 #
 # For a complete list run `ghostty +list-themes`
-theme = "Builtin Pastel Dark"
+theme = "Wombat"
 font-family = "Roboto Mono"
 font-size = 10.5
 cursor-style = bar
@@ -22,7 +26,7 @@ cursor-style-blink = false
 clipboard-read = allow
 clipboard-write = allow
 
-window-theme = dark
+window-theme = system
 window-decoration = auto
 window-padding-x = 2
 window-height = 24
